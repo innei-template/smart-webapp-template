@@ -35,7 +35,7 @@
     "@tanstack/react-query": "5.90.6",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "es-toolkit": "1.41.0",
+    "es-toolkit": "1.53.1",
     "foxact": "0.2.49",
     "immer": "10.2.0",
     "jotai": "2.15.1",
